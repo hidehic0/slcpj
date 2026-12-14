@@ -10,4 +10,5 @@ type Problem struct {
 	Author         string     `json:"author"`
 	AllowableError int        `json:"allowableError"`
 	Testcases      []Testcase `json:"testcases"`
+	TimeLimit      float32    `json:"timeLimit"`
 }
