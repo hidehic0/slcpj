@@ -51,7 +51,12 @@
             shellHook = ''
               ${config.pre-commit.shellHook}
             '';
-            packages = with pkgs; [ gitleaks ];
+            packages = with pkgs; [
+              gitleaks
+              go
+              go-licenses
+              cobra-cli
+            ];
           };
         };
     };
