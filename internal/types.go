@@ -12,3 +12,9 @@ type Problem struct {
 	Testcases      []Testcase `json:"testcases"`
 	TimeLimit      float32    `json:"timeLimit"`
 }
+
+type Results struct {
+	Time       float32
+	Output     string
+	StatusCode int
+}
